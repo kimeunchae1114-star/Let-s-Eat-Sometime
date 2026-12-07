@@ -25,9 +25,9 @@ const SECTION_META: Record<
       'Swipe right if your friend is setting a real plan, or swipe left if they are just keeping things warm and friendly.',
   },
   expressions: {
-    headline: '3 easy English replies that always sound natural',
+    headline: '3 English expressions to keep in your pocket',
     subtitle:
-      'Practice these friendly responses so you know whether to wave warmly, check the vibe, or lock in Friday dinner.',
+      'Review these everyday phrases and idioms so you know how to read the vibe and respond naturally.',
   },
 };
 

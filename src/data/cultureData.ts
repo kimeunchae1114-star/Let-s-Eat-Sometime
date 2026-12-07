@@ -146,28 +146,28 @@ export const ENGLISH_EXPRESSIONS: EnglishExpression[] = [
   },
   {
     id: 2,
-    situation: 'Gently checking if they mean it',
-    phrase: 'I\'d love to! Should we pick a day this week, or catch up later?',
-    vibe: 'Friendly & zero-pressure',
+    situation: 'Spotting the hidden meaning',
+    phrase: 'read between the lines',
+    vibe: 'Useful idiom',
     whyItWorks:
-      'If you actually want to hang out with this classmate, this gives them an easy, polite off-ramp if they were just saying hi—and an easy green light if they want to make real plans.',
+      'To "read between the lines" means noticing what someone really means beyond their exact words. When a friend says "Let\'s eat sometime!" without naming a day or spot, reading between the lines helps you see it is a warm goodbye.',
     replyPreview: {
-      friendLine: 'We should grab lunch together sometime!',
-      yourLine: 'I\'d love to! Should we pick a day this week, or catch up later?',
-      friendFollowUp: 'Ooh actually, how about Thursday after noon class?',
+      friendLine: 'Class was fun today! Let\'s eat sometime!',
+      yourLine: 'Sounds good! (Reading between the lines: no dinner date needed—just a warm bye!)',
+      friendFollowUp: 'Yes! See you in lecture next week!',
     },
   },
   {
     id: 3,
-    situation: 'Turning "sometime" into a real plan',
-    phrase: 'Let\'s grab food this Friday around 6 — are you free?',
-    vibe: 'Clear & proactive',
+    situation: 'Accepting a real invitation',
+    phrase: 'take someone up on an offer',
+    vibe: 'Useful idiom',
     whyItWorks:
-      'Ready to turn a campus acquaintance into a real friend? Skip vague words and offer a specific day and time. In Korea, adding concrete details signals that you truly want to meet up.',
+      'To "take someone up on an offer" means saying yes when someone genuinely invites you to do something. Once a friend gives a real time like Friday at 6, go ahead and take them up on it!',
     replyPreview: {
-      friendLine: 'Hey! Good seeing you in the library today.',
-      yourLine: 'You too! Let\'s grab food this Friday around 6 — are you free?',
-      friendFollowUp: 'Yes, I\'m free at 6! Let\'s go to the noodle place!',
+      friendLine: 'Are you free Friday at 6? Let\'s grab barbecue near campus!',
+      yourLine: 'I\'d love to take you up on that offer—Friday at 6 works great!',
+      friendFollowUp: 'Awesome, let\'s meet outside the main gate at 6!',
     },
   },
 ];
