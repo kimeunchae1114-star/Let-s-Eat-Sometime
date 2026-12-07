@@ -1,0 +1,6 @@
+{
+  "name": "Let's Eat Sometime?",
+  "description": "A friendly cultural pocket guide helping exchange students understand when Koreans mean 'Let's grab a meal sometime' as a warm greeting versus a real invitation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
